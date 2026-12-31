@@ -198,7 +198,7 @@ a.video:hover { transform: translateY(-4px); }
 a.social:hover { transform: translateY(-4px); }
 .s1 { background: var(--ink); } .s2 { background: var(--pro); } .s3 { background: var(--cocoa); }
 
-footer { padding: 30px 0 110px; color: var(--muted); font-size: 15px; font-weight: 700; }
+footer { padding: 30px 0 160px; color: var(--muted); font-size: 15px; font-weight: 700; }
 
 /* La mascota que vive en la página */
 /* Redes flotantes: siempre a mano. Sin enlace todavía, llevan a la sección Redes. */
@@ -441,7 +441,7 @@ footer { padding: 30px 0 110px; color: var(--muted); font-size: 15px; font-weigh
   </section>
 </main>
 
-<footer><div class="wrap"><span data-t="footer">MimuPet. Una mascota tierna que te recuerda lo importante.</span> <a id="privacy-link" href="privacidad.html" data-t="privacy">Privacidad</a></div></footer>
+<footer><div class="wrap"><span data-t="footer">MimuPet. Una mascota tierna que te recuerda lo importante.</span> <a id="privacy-link" href="privacidad.html" data-t="privacy">Privacidad</a> · <a id="terms-link" href="terminos.html" data-t="terms">Términos del servicio</a></div></footer>
 
 <div id="buddy-tip" role="status" data-t="tip">Hola, soy Perro. Tócame o arrástrame.</div>
 <button id="buddy" type="button" aria-label="Mascota de la página: tócala para ver corazones" data-t-aria="buddy">
@@ -506,7 +506,7 @@ footer { padding: 30px 0 110px; color: var(--muted); font-size: 15px; font-weigh
       fine: "You’ll see the price in the app before buying. Google Play handles the purchase.",
       private_h: "Your things stay on your phone.",
       private_lead: "The app has no internet access. No accounts, no ads, no tracking. Every permission is explained before it’s requested.",
-      privacy_more: "Read the privacy policy", privacy: "Privacy",
+      privacy_more: "Read the privacy policy", privacy: "Privacy", terms: "Terms of Service",
       social_h: "Follow us.", social_nav: "Social media", footer: "MimuPet. A cute pet that reminds you of what matters.",
       parade_hint: "Tap one to try it", parade_group: "Choose the pet to try", try_me: "Try me!",
       tip: "Hi, I’m Dog. Tap me or drag me.", buddy: "The page’s pet: tap it to see hearts",
@@ -523,6 +523,7 @@ footer { padding: 30px 0 110px; color: var(--muted); font-size: 15px; font-weigh
     document.getElementById("sound").title = TEXT.voice;
     document.getElementById("privacy-more").href = "privacy.html";
     document.getElementById("privacy-link").href = "privacy.html";
+    document.getElementById("terms-link").href = "terms.html";
   }
   /* Nombre y sonido en inglés, igual que en la app. */
   var PETS_EN = {

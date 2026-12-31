@@ -6,7 +6,7 @@ window.MIMUPET = {
   // Enlace de la app en Google Play.
   play: "",
 
-  // Correo de contacto. Aparece en la política de privacidad.
+  // Correo de contacto. Aparece en la política de privacidad (en los términos está escrito a mano).
   contacto: "soporteags90@gmail.com",
 
   // Las redes. Al pegar un enlace, el botón pasa a llevar a esa red.
